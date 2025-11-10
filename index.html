@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechVision - Innovative Technology Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#6366f1',
+              secondary: '#8b5cf6',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Smooth scroll */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Mobile menu toggle using CSS only */
+      #menu-toggle {
+        display: none;
+      }
+
+      #menu-toggle:checked ~ #mobile-menu {
+        display: block;
+      }
+
+      /* Animations */
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 0.3;
+        }
+        50% {
+          opacity: 0.5;
+        }
+      }
+
+      .animate-pulse-custom {
+        animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+    </style>
+  </head>
+  <body class="font-sans antialiased">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
+      <nav class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-2">
+            <div
+              class="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center"
+            >
+              <i class="fas fa-bolt text-white text-xl"></i>
+            </div>
+            <span
+              class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+              >TechVision</span
+            >
+          </div>
+
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-8">
+            <a href="#home" class="text-gray-700 hover:text-purple-600 transition">Home</a>
+            <a href="#features" class="text-gray-700 hover:text-purple-600 transition">Features</a>
+            <a href="#about" class="text-gray-700 hover:text-purple-600 transition">About</a>
+            <a href="#contact" class="text-gray-700 hover:text-purple-600 transition">Contact</a>
+          </div>
+
+          <button
+            class="hidden md:block px-6 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full hover:shadow-lg transition transform hover:scale-105"
+          >
+            Get Started
+          </button>
+
+          <!-- Mobile Menu Toggle -->
+          <label for="menu-toggle" class="md:hidden cursor-pointer text-gray-700">
+            <i class="fas fa-bars text-2xl"></i>
+          </label>
+          <input type="checkbox" id="menu-toggle" class="hidden" />
+
+          <!-- Mobile Menu -->
+          <div
+            id="mobile-menu"
+            class="hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-md shadow-lg md:hidden"
+          >
+            <div class="container mx-auto px-6 py-4">
+              <a href="#home" class="block py-2 text-gray-700 hover:text-purple-600">Home</a>
+              <a href="#features" class="block py-2 text-gray-700 hover:text-purple-600"
+                >Features</a
+              >
+              <a href="#about" class="block py-2 text-gray-700 hover:text-purple-600">About</a>
+              <a href="#contact" class="block py-2 text-gray-700 hover:text-purple-600">Contact</a>
+              <button
+                class="mt-4 w-full px-6 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full"
+              >
+                Get Started
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-20 bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center justify-between">
+          <div class="md:w-1/2 mb-10 md:mb-0">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+              <span
+                class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+              >
+                Innovate Your Future
+              </span>
+              <br />
+              <span class="text-gray-800">With Technology</span>
+            </h1>
+            <p class="text-xl text-gray-600 mb-8">
+              Transform your business with cutting-edge solutions. We deliver innovative technology
+              that drives growth and success.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="#contact"
+                class="px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-semibold hover:shadow-xl transition transform hover:scale-105 text-center"
+              >
+                Start Free Trial
+              </a>
+              <a
+                href="#about"
+                class="px-8 py-4 border-2 border-purple-600 text-purple-600 rounded-full font-semibold hover:bg-purple-50 transition text-center"
+              >
+                Watch Demo
+              </a>
+            </div>
+          </div>
+          <div class="md:w-1/2 flex justify-center">
+            <div class="relative">
+              <div
+                class="absolute -inset-4 bg-gradient-to-r from-blue-400 to-purple-600 rounded-full blur-2xl opacity-30 animate-pulse-custom"
+              ></div>
+              <div
+                class="relative w-80 h-80 bg-gradient-to-br from-blue-500 to-purple-600 rounded-3xl flex items-center justify-center transform rotate-6 hover:rotate-0 transition duration-500"
+              >
+                <i class="fas fa-rocket text-white text-9xl"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold mb-4">
+            <span
+              class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+            >
+              Our Features
+            </span>
+          </h2>
+          <p class="text-xl text-gray-600">Powerful tools to accelerate your business growth</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div
+            class="group p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-purple-50 hover:shadow-2xl transition transform hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+            >
+              <i class="fas fa-brain text-white text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-800">AI-Powered Analytics</h3>
+            <p class="text-gray-600">
+              Leverage advanced artificial intelligence to gain deep insights into your data and
+              make informed decisions faster.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div
+            class="group p-8 rounded-2xl bg-gradient-to-br from-purple-50 to-pink-50 hover:shadow-2xl transition transform hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+            >
+              <i class="fas fa-shield-alt text-white text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-800">Enterprise Security</h3>
+            <p class="text-gray-600">
+              Bank-level encryption and security protocols to protect your data and ensure complete
+              privacy and compliance.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div
+            class="group p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-50 hover:shadow-2xl transition transform hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+            >
+              <i class="fas fa-cloud text-white text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-800">Cloud Integration</h3>
+            <p class="text-gray-600">
+              Seamlessly integrate with popular cloud platforms and access your data anywhere,
+              anytime with real-time sync.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="md:w-1/2">
+            <div class="relative">
+              <div
+                class="absolute -inset-4 bg-gradient-to-r from-blue-400 to-purple-600 rounded-2xl blur-xl opacity-30"
+              ></div>
+              <img
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=600&fit=crop"
+                alt="Team"
+                class="relative rounded-2xl shadow-2xl"
+              />
+            </div>
+          </div>
+          <div class="md:w-1/2">
+            <h2 class="text-4xl font-bold mb-6">
+              <span
+                class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+              >
+                About TechVision
+              </span>
+            </h2>
+            <p class="text-lg text-gray-600 mb-6">
+              Founded in 2020, TechVision has been at the forefront of technological innovation,
+              helping businesses transform their operations through cutting-edge solutions.
+            </p>
+            <p class="text-lg text-gray-600 mb-6">
+              Our team of experts combines deep industry knowledge with technical expertise to
+              deliver solutions that drive real business value.
+            </p>
+            <div class="grid grid-cols-2 gap-6">
+              <div class="p-4 bg-white rounded-xl shadow-md hover:shadow-xl transition">
+                <div
+                  class="text-3xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+                >
+                  500+
+                </div>
+                <div class="text-gray-600">Happy Clients</div>
+              </div>
+              <div class="p-4 bg-white rounded-xl shadow-md hover:shadow-xl transition">
+                <div
+                  class="text-3xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+                >
+                  98%
+                </div>
+                <div class="text-gray-600">Satisfaction Rate</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4">
+              <span
+                class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+              >
+                Get In Touch
+              </span>
+            </h2>
+            <p class="text-xl text-gray-600">Ready to transform your business? Contact us today!</p>
+          </div>
+
+          <form class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl shadow-xl">
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label class="block text-gray-700 font-semibold mb-2">Name</label>
+                <input
+                  type="text"
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:ring-2 focus:ring-purple-200 outline-none transition"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div>
+                <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                <input
+                  type="email"
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:ring-2 focus:ring-purple-200 outline-none transition"
+                  placeholder="your@email.com"
+                  required
+                />
+              </div>
+            </div>
+            <div class="mb-6">
+              <label class="block text-gray-700 font-semibold mb-2">Subject</label>
+              <input
+                type="text"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:ring-2 focus:ring-purple-200 outline-none transition"
+                placeholder="How can we help?"
+                required
+              />
+            </div>
+            <div class="mb-6">
+              <label class="block text-gray-700 font-semibold mb-2">Message</label>
+              <textarea
+                rows="5"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-purple-500 focus:ring-2 focus:ring-purple-200 outline-none transition"
+                placeholder="Tell us more about your project..."
+                required
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="w-full px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-semibold hover:shadow-xl transition transform hover:scale-105"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-6 md:mb-0">
+            <div class="flex items-center space-x-2 mb-4">
+              <div
+                class="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center"
+              >
+                <i class="fas fa-bolt text-white text-xl"></i>
+              </div>
+              <span class="text-2xl font-bold">TechVision</span>
+            </div>
+            <p class="text-gray-400">© 2025 TechVision. All rights reserved.</p>
+          </div>
+
+          <div class="flex space-x-6">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center hover:scale-110 transition"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center hover:scale-110 transition"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center hover:scale-110 transition"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center hover:scale-110 transition"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
